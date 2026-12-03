@@ -1,0 +1,118 @@
+{
+  "baseline": {
+    "version": "4.14.1",
+    "passes": 39,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": []
+  },
+  "baselineFinal": {
+    "version": "4.14.1",
+    "passes": 39,
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": [
+          [
+            ".text-link[href$=\"#calendar\"] > span[aria-hidden=\"true\"]"
+          ],
+          [
+            ".text-link[href$=\"#assignments\"] > span[aria-hidden=\"true\"]"
+          ],
+          [
+            ".text-link[href=\"#assignments/heuristic-review\"] > span[aria-hidden=\"true\"]"
+          ]
+        ]
+      }
+    ],
+    "violations": []
+  },
+  "standardSettings": {
+    "version": "4.14.1",
+    "passes": 40,
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": [
+          [
+            ".text-link[href$=\"#calendar\"] > span[aria-hidden=\"true\"]"
+          ],
+          [
+            ".text-link[href$=\"#assignments\"] > span[aria-hidden=\"true\"]"
+          ],
+          [
+            ".text-link[href=\"#assignments/heuristic-review\"] > span[aria-hidden=\"true\"]"
+          ]
+        ]
+      }
+    ],
+    "violations": []
+  },
+  "highSettings": {
+    "version": "4.14.1",
+    "passes": 40,
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": [
+          [
+            ".text-link[href$=\"#calendar\"] > span[aria-hidden=\"true\"]"
+          ],
+          [
+            ".text-link[href$=\"#assignments\"] > span[aria-hidden=\"true\"]"
+          ],
+          [
+            ".text-link[href=\"#assignments/heuristic-review\"] > span[aria-hidden=\"true\"]"
+          ]
+        ]
+      }
+    ],
+    "violations": []
+  },
+  "examHigh": {
+    "version": "4.14.1",
+    "passes": 41,
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": [
+          [
+            ".text-link > span[aria-hidden=\"true\"]"
+          ]
+        ]
+      }
+    ],
+    "violations": []
+  },
+  "mixedMobile": {
+    "version": "4.14.1",
+    "passes": 41,
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": [
+          [
+            ".text-link > span[aria-hidden=\"true\"]"
+          ]
+        ]
+      }
+    ],
+    "violations": []
+  },
+  "assignmentDialog": {
+    "version": "4.14.1",
+    "passes": 41,
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": [
+          [
+            ".text-link > span[aria-hidden=\"true\"]"
+          ]
+        ]
+      }
+    ],
+    "violations": []
+  }
+}

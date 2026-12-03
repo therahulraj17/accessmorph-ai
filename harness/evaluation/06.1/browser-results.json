@@ -1,0 +1,1441 @@
+{
+  "evaluation": "Phase 06.1 scripted production browser comparison",
+  "environment": {
+    "node": "v25.8.2",
+    "os": "win32",
+    "release": "10.0.26300",
+    "cpu": "13th Gen Intel(R) Core(TM) i7-13620H",
+    "chrome": "158.0.8127.37",
+    "playwright": "1.65.2",
+    "axe": "4.14.1"
+  },
+  "fixtureLocalTime": "2026-12-03 09:00",
+  "provider": "disabled",
+  "trials": [
+    {
+      "task": "Data Structures midterm preparation",
+      "mode": "baseline",
+      "trial": 1,
+      "clicks": 2,
+      "commands": 0,
+      "textEntries": 0,
+      "objectiveCharacters": 0,
+      "routeTransitions": [
+        "#courses/data-structures"
+      ],
+      "completed": true,
+      "events": [
+        {
+          "kind": "click",
+          "target": "Data Structures"
+        },
+        {
+          "kind": "click",
+          "target": "Tracing graph searches"
+        }
+      ],
+      "elapsedMs": 130.88,
+      "transitions": 1
+    },
+    {
+      "task": "Data Structures midterm preparation",
+      "mode": "adapted",
+      "trial": 1,
+      "clicks": 1,
+      "commands": 1,
+      "textEntries": 1,
+      "objectiveCharacters": 39,
+      "routeTransitions": [],
+      "completed": true,
+      "events": [
+        {
+          "kind": "textEntry",
+          "target": "objective-text"
+        },
+        {
+          "kind": "key:Enter",
+          "target": "objective-text"
+        },
+        {
+          "kind": "click",
+          "target": "Tracing graph searches"
+        }
+      ],
+      "elapsedMs": 106.56,
+      "transitions": 1
+    },
+    {
+      "task": "Data Structures midterm preparation",
+      "mode": "adapted",
+      "trial": 2,
+      "clicks": 1,
+      "commands": 1,
+      "textEntries": 1,
+      "objectiveCharacters": 39,
+      "routeTransitions": [],
+      "completed": true,
+      "events": [
+        {
+          "kind": "textEntry",
+          "target": "objective-text"
+        },
+        {
+          "kind": "key:Enter",
+          "target": "objective-text"
+        },
+        {
+          "kind": "click",
+          "target": "Tracing graph searches"
+        }
+      ],
+      "elapsedMs": 102.44,
+      "transitions": 1
+    },
+    {
+      "task": "Data Structures midterm preparation",
+      "mode": "baseline",
+      "trial": 2,
+      "clicks": 2,
+      "commands": 0,
+      "textEntries": 0,
+      "objectiveCharacters": 0,
+      "routeTransitions": [
+        "#courses/data-structures"
+      ],
+      "completed": true,
+      "events": [
+        {
+          "kind": "click",
+          "target": "Data Structures"
+        },
+        {
+          "kind": "click",
+          "target": "Tracing graph searches"
+        }
+      ],
+      "elapsedMs": 98.97,
+      "transitions": 1
+    },
+    {
+      "task": "Data Structures midterm preparation",
+      "mode": "baseline",
+      "trial": 3,
+      "clicks": 2,
+      "commands": 0,
+      "textEntries": 0,
+      "objectiveCharacters": 0,
+      "routeTransitions": [
+        "#courses/data-structures"
+      ],
+      "completed": true,
+      "events": [
+        {
+          "kind": "click",
+          "target": "Data Structures"
+        },
+        {
+          "kind": "click",
+          "target": "Tracing graph searches"
+        }
+      ],
+      "elapsedMs": 100.74,
+      "transitions": 1
+    },
+    {
+      "task": "Data Structures midterm preparation",
+      "mode": "adapted",
+      "trial": 3,
+      "clicks": 1,
+      "commands": 1,
+      "textEntries": 1,
+      "objectiveCharacters": 39,
+      "routeTransitions": [],
+      "completed": true,
+      "events": [
+        {
+          "kind": "textEntry",
+          "target": "objective-text"
+        },
+        {
+          "kind": "key:Enter",
+          "target": "objective-text"
+        },
+        {
+          "kind": "click",
+          "target": "Tracing graph searches"
+        }
+      ],
+      "elapsedMs": 110.59,
+      "transitions": 1
+    },
+    {
+      "task": "Graph traversal lab completion",
+      "mode": "baseline",
+      "trial": 1,
+      "clicks": 3,
+      "commands": 0,
+      "textEntries": 1,
+      "objectiveCharacters": 0,
+      "routeTransitions": [
+        "#assignments/graph-traversal"
+      ],
+      "completed": true,
+      "events": [
+        {
+          "kind": "click",
+          "target": "Open assignment →"
+        },
+        {
+          "kind": "textEntry",
+          "target": "draft-text"
+        },
+        {
+          "kind": "click",
+          "target": "Review draft"
+        },
+        {
+          "kind": "click",
+          "target": "Confirm submission"
+        }
+      ],
+      "elapsedMs": 190.86,
+      "transitions": 1
+    },
+    {
+      "task": "Graph traversal lab completion",
+      "mode": "adapted",
+      "trial": 1,
+      "clicks": 2,
+      "commands": 1,
+      "textEntries": 2,
+      "objectiveCharacters": 32,
+      "routeTransitions": [],
+      "completed": true,
+      "events": [
+        {
+          "kind": "textEntry",
+          "target": "objective-text"
+        },
+        {
+          "kind": "key:Enter",
+          "target": "objective-text"
+        },
+        {
+          "kind": "textEntry",
+          "target": "draft-text"
+        },
+        {
+          "kind": "click",
+          "target": "Review draft"
+        },
+        {
+          "kind": "click",
+          "target": "Confirm submission"
+        }
+      ],
+      "elapsedMs": 208.5,
+      "transitions": 1
+    },
+    {
+      "task": "Graph traversal lab completion",
+      "mode": "adapted",
+      "trial": 2,
+      "clicks": 2,
+      "commands": 1,
+      "textEntries": 2,
+      "objectiveCharacters": 32,
+      "routeTransitions": [],
+      "completed": true,
+      "events": [
+        {
+          "kind": "textEntry",
+          "target": "objective-text"
+        },
+        {
+          "kind": "key:Enter",
+          "target": "objective-text"
+        },
+        {
+          "kind": "textEntry",
+          "target": "draft-text"
+        },
+        {
+          "kind": "click",
+          "target": "Review draft"
+        },
+        {
+          "kind": "click",
+          "target": "Confirm submission"
+        }
+      ],
+      "elapsedMs": 214.37,
+      "transitions": 1
+    },
+    {
+      "task": "Graph traversal lab completion",
+      "mode": "baseline",
+      "trial": 2,
+      "clicks": 3,
+      "commands": 0,
+      "textEntries": 1,
+      "objectiveCharacters": 0,
+      "routeTransitions": [
+        "#assignments/graph-traversal"
+      ],
+      "completed": true,
+      "events": [
+        {
+          "kind": "click",
+          "target": "Open assignment →"
+        },
+        {
+          "kind": "textEntry",
+          "target": "draft-text"
+        },
+        {
+          "kind": "click",
+          "target": "Review draft"
+        },
+        {
+          "kind": "click",
+          "target": "Confirm submission"
+        }
+      ],
+      "elapsedMs": 213.66,
+      "transitions": 1
+    },
+    {
+      "task": "Graph traversal lab completion",
+      "mode": "baseline",
+      "trial": 3,
+      "clicks": 3,
+      "commands": 0,
+      "textEntries": 1,
+      "objectiveCharacters": 0,
+      "routeTransitions": [
+        "#assignments/graph-traversal"
+      ],
+      "completed": true,
+      "events": [
+        {
+          "kind": "click",
+          "target": "Open assignment →"
+        },
+        {
+          "kind": "textEntry",
+          "target": "draft-text"
+        },
+        {
+          "kind": "click",
+          "target": "Review draft"
+        },
+        {
+          "kind": "click",
+          "target": "Confirm submission"
+        }
+      ],
+      "elapsedMs": 199.29,
+      "transitions": 1
+    },
+    {
+      "task": "Graph traversal lab completion",
+      "mode": "adapted",
+      "trial": 3,
+      "clicks": 2,
+      "commands": 1,
+      "textEntries": 2,
+      "objectiveCharacters": 32,
+      "routeTransitions": [],
+      "completed": true,
+      "events": [
+        {
+          "kind": "textEntry",
+          "target": "objective-text"
+        },
+        {
+          "kind": "key:Enter",
+          "target": "objective-text"
+        },
+        {
+          "kind": "textEntry",
+          "target": "draft-text"
+        },
+        {
+          "kind": "click",
+          "target": "Review draft"
+        },
+        {
+          "kind": "click",
+          "target": "Confirm submission"
+        }
+      ],
+      "elapsedMs": 204.94,
+      "transitions": 1
+    },
+    {
+      "task": "Upcoming deadline review",
+      "mode": "baseline",
+      "trial": 1,
+      "clicks": 1,
+      "commands": 0,
+      "textEntries": 0,
+      "objectiveCharacters": 0,
+      "routeTransitions": [
+        "#calendar"
+      ],
+      "completed": true,
+      "events": [
+        {
+          "kind": "click",
+          "target": "Calendar"
+        }
+      ],
+      "elapsedMs": 112.1,
+      "transitions": 1
+    },
+    {
+      "task": "Upcoming deadline review",
+      "mode": "adapted",
+      "trial": 1,
+      "clicks": 0,
+      "commands": 1,
+      "textEntries": 1,
+      "objectiveCharacters": 40,
+      "routeTransitions": [],
+      "completed": true,
+      "events": [
+        {
+          "kind": "textEntry",
+          "target": "objective-text"
+        },
+        {
+          "kind": "key:Enter",
+          "target": "objective-text"
+        }
+      ],
+      "elapsedMs": 80.66,
+      "transitions": 1
+    },
+    {
+      "task": "Upcoming deadline review",
+      "mode": "adapted",
+      "trial": 2,
+      "clicks": 0,
+      "commands": 1,
+      "textEntries": 1,
+      "objectiveCharacters": 40,
+      "routeTransitions": [],
+      "completed": true,
+      "events": [
+        {
+          "kind": "textEntry",
+          "target": "objective-text"
+        },
+        {
+          "kind": "key:Enter",
+          "target": "objective-text"
+        }
+      ],
+      "elapsedMs": 80.54,
+      "transitions": 1
+    },
+    {
+      "task": "Upcoming deadline review",
+      "mode": "baseline",
+      "trial": 2,
+      "clicks": 1,
+      "commands": 0,
+      "textEntries": 0,
+      "objectiveCharacters": 0,
+      "routeTransitions": [
+        "#calendar"
+      ],
+      "completed": true,
+      "events": [
+        {
+          "kind": "click",
+          "target": "Calendar"
+        }
+      ],
+      "elapsedMs": 77.69,
+      "transitions": 1
+    },
+    {
+      "task": "Upcoming deadline review",
+      "mode": "baseline",
+      "trial": 3,
+      "clicks": 1,
+      "commands": 0,
+      "textEntries": 0,
+      "objectiveCharacters": 0,
+      "routeTransitions": [
+        "#calendar"
+      ],
+      "completed": true,
+      "events": [
+        {
+          "kind": "click",
+          "target": "Calendar"
+        }
+      ],
+      "elapsedMs": 82.52,
+      "transitions": 1
+    },
+    {
+      "task": "Upcoming deadline review",
+      "mode": "adapted",
+      "trial": 3,
+      "clicks": 0,
+      "commands": 1,
+      "textEntries": 1,
+      "objectiveCharacters": 40,
+      "routeTransitions": [],
+      "completed": true,
+      "events": [
+        {
+          "kind": "textEntry",
+          "target": "objective-text"
+        },
+        {
+          "kind": "key:Enter",
+          "target": "objective-text"
+        }
+      ],
+      "elapsedMs": 81.52,
+      "transitions": 1
+    },
+    {
+      "task": "Statistics revision and design memo completion",
+      "mode": "baseline",
+      "trial": 1,
+      "clicks": 6,
+      "commands": 0,
+      "textEntries": 1,
+      "objectiveCharacters": 0,
+      "routeTransitions": [
+        "#courses/applied-statistics",
+        "#assignments",
+        "#assignments/heuristic-review"
+      ],
+      "completed": true,
+      "events": [
+        {
+          "kind": "click",
+          "target": "Applied Statistics"
+        },
+        {
+          "kind": "click",
+          "target": "Confidence interval study sheet"
+        },
+        {
+          "kind": "click",
+          "target": "Assignments"
+        },
+        {
+          "kind": "click",
+          "target": "Heuristic review memo"
+        },
+        {
+          "kind": "textEntry",
+          "target": "draft-text"
+        },
+        {
+          "kind": "click",
+          "target": "Review draft"
+        },
+        {
+          "kind": "click",
+          "target": "Confirm submission"
+        }
+      ],
+      "elapsedMs": 390.26,
+      "transitions": 3
+    },
+    {
+      "task": "Statistics revision and design memo completion",
+      "mode": "adapted",
+      "trial": 1,
+      "clicks": 3,
+      "commands": 1,
+      "textEntries": 2,
+      "objectiveCharacters": 77,
+      "routeTransitions": [],
+      "completed": true,
+      "events": [
+        {
+          "kind": "textEntry",
+          "target": "objective-text"
+        },
+        {
+          "kind": "key:Enter",
+          "target": "objective-text"
+        },
+        {
+          "kind": "click",
+          "target": "Confidence interval study sheet"
+        },
+        {
+          "kind": "textEntry",
+          "target": "draft-text"
+        },
+        {
+          "kind": "click",
+          "target": "Review draft"
+        },
+        {
+          "kind": "click",
+          "target": "Confirm submission"
+        }
+      ],
+      "elapsedMs": 254.57,
+      "transitions": 1
+    },
+    {
+      "task": "Statistics revision and design memo completion",
+      "mode": "adapted",
+      "trial": 2,
+      "clicks": 3,
+      "commands": 1,
+      "textEntries": 2,
+      "objectiveCharacters": 77,
+      "routeTransitions": [],
+      "completed": true,
+      "events": [
+        {
+          "kind": "textEntry",
+          "target": "objective-text"
+        },
+        {
+          "kind": "key:Enter",
+          "target": "objective-text"
+        },
+        {
+          "kind": "click",
+          "target": "Confidence interval study sheet"
+        },
+        {
+          "kind": "textEntry",
+          "target": "draft-text"
+        },
+        {
+          "kind": "click",
+          "target": "Review draft"
+        },
+        {
+          "kind": "click",
+          "target": "Confirm submission"
+        }
+      ],
+      "elapsedMs": 273.12,
+      "transitions": 1
+    },
+    {
+      "task": "Statistics revision and design memo completion",
+      "mode": "baseline",
+      "trial": 2,
+      "clicks": 6,
+      "commands": 0,
+      "textEntries": 1,
+      "objectiveCharacters": 0,
+      "routeTransitions": [
+        "#courses/applied-statistics",
+        "#assignments",
+        "#assignments/heuristic-review"
+      ],
+      "completed": true,
+      "events": [
+        {
+          "kind": "click",
+          "target": "Applied Statistics"
+        },
+        {
+          "kind": "click",
+          "target": "Confidence interval study sheet"
+        },
+        {
+          "kind": "click",
+          "target": "Assignments"
+        },
+        {
+          "kind": "click",
+          "target": "Heuristic review memo"
+        },
+        {
+          "kind": "textEntry",
+          "target": "draft-text"
+        },
+        {
+          "kind": "click",
+          "target": "Review draft"
+        },
+        {
+          "kind": "click",
+          "target": "Confirm submission"
+        }
+      ],
+      "elapsedMs": 391,
+      "transitions": 3
+    },
+    {
+      "task": "Statistics revision and design memo completion",
+      "mode": "baseline",
+      "trial": 3,
+      "clicks": 6,
+      "commands": 0,
+      "textEntries": 1,
+      "objectiveCharacters": 0,
+      "routeTransitions": [
+        "#courses/applied-statistics",
+        "#assignments",
+        "#assignments/heuristic-review"
+      ],
+      "completed": true,
+      "events": [
+        {
+          "kind": "click",
+          "target": "Applied Statistics"
+        },
+        {
+          "kind": "click",
+          "target": "Confidence interval study sheet"
+        },
+        {
+          "kind": "click",
+          "target": "Assignments"
+        },
+        {
+          "kind": "click",
+          "target": "Heuristic review memo"
+        },
+        {
+          "kind": "textEntry",
+          "target": "draft-text"
+        },
+        {
+          "kind": "click",
+          "target": "Review draft"
+        },
+        {
+          "kind": "click",
+          "target": "Confirm submission"
+        }
+      ],
+      "elapsedMs": 395.18,
+      "transitions": 3
+    },
+    {
+      "task": "Statistics revision and design memo completion",
+      "mode": "adapted",
+      "trial": 3,
+      "clicks": 3,
+      "commands": 1,
+      "textEntries": 2,
+      "objectiveCharacters": 77,
+      "routeTransitions": [],
+      "completed": true,
+      "events": [
+        {
+          "kind": "textEntry",
+          "target": "objective-text"
+        },
+        {
+          "kind": "key:Enter",
+          "target": "objective-text"
+        },
+        {
+          "kind": "click",
+          "target": "Confidence interval study sheet"
+        },
+        {
+          "kind": "textEntry",
+          "target": "draft-text"
+        },
+        {
+          "kind": "click",
+          "target": "Review draft"
+        },
+        {
+          "kind": "click",
+          "target": "Confirm submission"
+        }
+      ],
+      "elapsedMs": 264.93,
+      "transitions": 1
+    },
+    {
+      "task": "Resume unfinished assignment",
+      "mode": "baseline",
+      "trial": 1,
+      "clicks": 1,
+      "commands": 0,
+      "textEntries": 1,
+      "objectiveCharacters": 0,
+      "routeTransitions": [
+        "#assignments/graph-traversal"
+      ],
+      "completed": true,
+      "events": [
+        {
+          "kind": "click",
+          "target": "Continue draft →"
+        },
+        {
+          "kind": "textEntry",
+          "target": "draft-text"
+        }
+      ],
+      "elapsedMs": 98.85,
+      "transitions": 1
+    },
+    {
+      "task": "Resume unfinished assignment",
+      "mode": "adapted",
+      "trial": 1,
+      "clicks": 0,
+      "commands": 1,
+      "textEntries": 2,
+      "objectiveCharacters": 45,
+      "routeTransitions": [],
+      "completed": true,
+      "events": [
+        {
+          "kind": "textEntry",
+          "target": "objective-text"
+        },
+        {
+          "kind": "key:Enter",
+          "target": "objective-text"
+        },
+        {
+          "kind": "textEntry",
+          "target": "draft-text"
+        }
+      ],
+      "elapsedMs": 94.99,
+      "transitions": 1
+    },
+    {
+      "task": "Resume unfinished assignment",
+      "mode": "adapted",
+      "trial": 2,
+      "clicks": 0,
+      "commands": 1,
+      "textEntries": 2,
+      "objectiveCharacters": 45,
+      "routeTransitions": [],
+      "completed": true,
+      "events": [
+        {
+          "kind": "textEntry",
+          "target": "objective-text"
+        },
+        {
+          "kind": "key:Enter",
+          "target": "objective-text"
+        },
+        {
+          "kind": "textEntry",
+          "target": "draft-text"
+        }
+      ],
+      "elapsedMs": 103.57,
+      "transitions": 1
+    },
+    {
+      "task": "Resume unfinished assignment",
+      "mode": "baseline",
+      "trial": 2,
+      "clicks": 1,
+      "commands": 0,
+      "textEntries": 1,
+      "objectiveCharacters": 0,
+      "routeTransitions": [
+        "#assignments/graph-traversal"
+      ],
+      "completed": true,
+      "events": [
+        {
+          "kind": "click",
+          "target": "Continue draft →"
+        },
+        {
+          "kind": "textEntry",
+          "target": "draft-text"
+        }
+      ],
+      "elapsedMs": 107.74,
+      "transitions": 1
+    },
+    {
+      "task": "Resume unfinished assignment",
+      "mode": "baseline",
+      "trial": 3,
+      "clicks": 1,
+      "commands": 0,
+      "textEntries": 1,
+      "objectiveCharacters": 0,
+      "routeTransitions": [
+        "#assignments/graph-traversal"
+      ],
+      "completed": true,
+      "events": [
+        {
+          "kind": "click",
+          "target": "Continue draft →"
+        },
+        {
+          "kind": "textEntry",
+          "target": "draft-text"
+        }
+      ],
+      "elapsedMs": 109.15,
+      "transitions": 1
+    },
+    {
+      "task": "Resume unfinished assignment",
+      "mode": "adapted",
+      "trial": 3,
+      "clicks": 0,
+      "commands": 1,
+      "textEntries": 2,
+      "objectiveCharacters": 45,
+      "routeTransitions": [],
+      "completed": true,
+      "events": [
+        {
+          "kind": "textEntry",
+          "target": "objective-text"
+        },
+        {
+          "kind": "key:Enter",
+          "target": "objective-text"
+        },
+        {
+          "kind": "textEntry",
+          "target": "draft-text"
+        }
+      ],
+      "elapsedMs": 90.78,
+      "transitions": 1
+    },
+    {
+      "task": "Data Structures midterm preparation",
+      "mode": "suggestion",
+      "trial": 1,
+      "clicks": 2,
+      "commands": 0,
+      "textEntries": 0,
+      "objectiveCharacters": 0,
+      "routeTransitions": [],
+      "completed": true,
+      "events": [
+        {
+          "kind": "click",
+          "target": "Prepare for Data Structures midterm"
+        },
+        {
+          "kind": "click",
+          "target": "Tracing graph searches"
+        }
+      ],
+      "elapsedMs": 153.95,
+      "transitions": 1
+    },
+    {
+      "task": "Data Structures midterm preparation",
+      "mode": "suggestion",
+      "trial": 2,
+      "clicks": 2,
+      "commands": 0,
+      "textEntries": 0,
+      "objectiveCharacters": 0,
+      "routeTransitions": [],
+      "completed": true,
+      "events": [
+        {
+          "kind": "click",
+          "target": "Prepare for Data Structures midterm"
+        },
+        {
+          "kind": "click",
+          "target": "Tracing graph searches"
+        }
+      ],
+      "elapsedMs": 172.65,
+      "transitions": 1
+    },
+    {
+      "task": "Data Structures midterm preparation",
+      "mode": "suggestion",
+      "trial": 3,
+      "clicks": 2,
+      "commands": 0,
+      "textEntries": 0,
+      "objectiveCharacters": 0,
+      "routeTransitions": [],
+      "completed": true,
+      "events": [
+        {
+          "kind": "click",
+          "target": "Prepare for Data Structures midterm"
+        },
+        {
+          "kind": "click",
+          "target": "Tracing graph searches"
+        }
+      ],
+      "elapsedMs": 147.24,
+      "transitions": 1
+    },
+    {
+      "task": "Graph traversal lab completion",
+      "mode": "suggestion",
+      "trial": 1,
+      "clicks": 3,
+      "commands": 0,
+      "textEntries": 1,
+      "objectiveCharacters": 0,
+      "routeTransitions": [],
+      "completed": true,
+      "events": [
+        {
+          "kind": "click",
+          "target": "Complete Graph traversal lab"
+        },
+        {
+          "kind": "textEntry",
+          "target": "draft-text"
+        },
+        {
+          "kind": "click",
+          "target": "Review draft"
+        },
+        {
+          "kind": "click",
+          "target": "Confirm submission"
+        }
+      ],
+      "elapsedMs": 228.73,
+      "transitions": 1
+    },
+    {
+      "task": "Graph traversal lab completion",
+      "mode": "suggestion",
+      "trial": 2,
+      "clicks": 3,
+      "commands": 0,
+      "textEntries": 1,
+      "objectiveCharacters": 0,
+      "routeTransitions": [],
+      "completed": true,
+      "events": [
+        {
+          "kind": "click",
+          "target": "Complete Graph traversal lab"
+        },
+        {
+          "kind": "textEntry",
+          "target": "draft-text"
+        },
+        {
+          "kind": "click",
+          "target": "Review draft"
+        },
+        {
+          "kind": "click",
+          "target": "Confirm submission"
+        }
+      ],
+      "elapsedMs": 254.03,
+      "transitions": 1
+    },
+    {
+      "task": "Graph traversal lab completion",
+      "mode": "suggestion",
+      "trial": 3,
+      "clicks": 3,
+      "commands": 0,
+      "textEntries": 1,
+      "objectiveCharacters": 0,
+      "routeTransitions": [],
+      "completed": true,
+      "events": [
+        {
+          "kind": "click",
+          "target": "Complete Graph traversal lab"
+        },
+        {
+          "kind": "textEntry",
+          "target": "draft-text"
+        },
+        {
+          "kind": "click",
+          "target": "Review draft"
+        },
+        {
+          "kind": "click",
+          "target": "Confirm submission"
+        }
+      ],
+      "elapsedMs": 227.71,
+      "transitions": 1
+    },
+    {
+      "task": "Upcoming deadline review",
+      "mode": "suggestion",
+      "trial": 1,
+      "clicks": 1,
+      "commands": 0,
+      "textEntries": 0,
+      "objectiveCharacters": 0,
+      "routeTransitions": [],
+      "completed": true,
+      "events": [
+        {
+          "kind": "click",
+          "target": "Review upcoming deadlines"
+        }
+      ],
+      "elapsedMs": 91.36,
+      "transitions": 1
+    },
+    {
+      "task": "Upcoming deadline review",
+      "mode": "suggestion",
+      "trial": 2,
+      "clicks": 1,
+      "commands": 0,
+      "textEntries": 0,
+      "objectiveCharacters": 0,
+      "routeTransitions": [],
+      "completed": true,
+      "events": [
+        {
+          "kind": "click",
+          "target": "Review upcoming deadlines"
+        }
+      ],
+      "elapsedMs": 74.59,
+      "transitions": 1
+    },
+    {
+      "task": "Upcoming deadline review",
+      "mode": "suggestion",
+      "trial": 3,
+      "clicks": 1,
+      "commands": 0,
+      "textEntries": 0,
+      "objectiveCharacters": 0,
+      "routeTransitions": [],
+      "completed": true,
+      "events": [
+        {
+          "kind": "click",
+          "target": "Review upcoming deadlines"
+        }
+      ],
+      "elapsedMs": 108.51,
+      "transitions": 1
+    },
+    {
+      "task": "Resume unfinished assignment",
+      "mode": "suggestion",
+      "trial": 1,
+      "clicks": 1,
+      "commands": 0,
+      "textEntries": 1,
+      "objectiveCharacters": 0,
+      "routeTransitions": [],
+      "completed": true,
+      "events": [
+        {
+          "kind": "click",
+          "target": "Resume Graph traversal lab"
+        },
+        {
+          "kind": "textEntry",
+          "target": "draft-text"
+        }
+      ],
+      "elapsedMs": 119.32,
+      "transitions": 1
+    },
+    {
+      "task": "Resume unfinished assignment",
+      "mode": "suggestion",
+      "trial": 2,
+      "clicks": 1,
+      "commands": 0,
+      "textEntries": 1,
+      "objectiveCharacters": 0,
+      "routeTransitions": [],
+      "completed": true,
+      "events": [
+        {
+          "kind": "click",
+          "target": "Resume Graph traversal lab"
+        },
+        {
+          "kind": "textEntry",
+          "target": "draft-text"
+        }
+      ],
+      "elapsedMs": 116.64,
+      "transitions": 1
+    },
+    {
+      "task": "Resume unfinished assignment",
+      "mode": "suggestion",
+      "trial": 3,
+      "clicks": 1,
+      "commands": 0,
+      "textEntries": 1,
+      "objectiveCharacters": 0,
+      "routeTransitions": [],
+      "completed": true,
+      "events": [
+        {
+          "kind": "click",
+          "target": "Resume Graph traversal lab"
+        },
+        {
+          "kind": "textEntry",
+          "target": "draft-text"
+        }
+      ],
+      "elapsedMs": 113.92,
+      "transitions": 1
+    }
+  ],
+  "checks": [
+    "keyboard tab and Enter with visible retained focus, opt-in local path, live status, pins, feedback scores, contradiction preserves layout, undo, draft reload and explicit review"
+  ],
+  "accessibility": [
+    {
+      "state": "default objective suggestions",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            ".text-link[href$=\"#calendar\"] > span[aria-hidden=\"true\"]",
+            ".text-link[href$=\"#assignments\"] > span[aria-hidden=\"true\"]",
+            ".text-link[href=\"#assignments/graph-traversal\"] > span[aria-hidden=\"true\"]"
+          ]
+        }
+      ]
+    },
+    {
+      "state": "adapted workspace with clarification and inspector",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            ".text-link[href$=\"#practice\"] > span[aria-hidden=\"true\"]",
+            ".text-link[href$=\"#calendar\"] > span[aria-hidden=\"true\"]"
+          ]
+        }
+      ]
+    },
+    {
+      "state": "360 pixels, high contrast, 150% text and resume suggestion",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            ".text-link[href$=\"#calendar\"] > span[aria-hidden=\"true\"]",
+            ".text-link[href$=\"#assignments\"] > span[aria-hidden=\"true\"]",
+            ".text-link[href=\"#assignments/graph-traversal\"] > span[aria-hidden=\"true\"]"
+          ]
+        }
+      ]
+    }
+  ],
+  "viewports": [
+    {
+      "width": 768,
+      "height": 1024,
+      "scroll": 768,
+      "client": 768
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "client": 390
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "scroll": 360,
+      "client": 360
+    }
+  ],
+  "screenshots": [
+    "harness/screenshots/06.1-intent-improvements/desktop-suggestions.png",
+    "harness/screenshots/06.1-intent-improvements/mobile-suggestions-high-contrast.png"
+  ],
+  "console": [],
+  "network": [],
+  "intentApiRequests": 0,
+  "comparison": [
+    {
+      "name": "Data Structures midterm preparation",
+      "baseline": {
+        "completed": 3,
+        "attempts": 3,
+        "clicks": 2,
+        "commands": 0,
+        "textEntries": 0,
+        "actions": 2,
+        "transitions": 1,
+        "elapsedMs": 100.74
+      },
+      "adapted": {
+        "completed": 3,
+        "attempts": 3,
+        "clicks": 1,
+        "commands": 1,
+        "textEntries": 1,
+        "actions": 3,
+        "transitions": 1,
+        "elapsedMs": 106.56
+      },
+      "suggestion": {
+        "completed": 3,
+        "attempts": 3,
+        "clicks": 2,
+        "commands": 0,
+        "textEntries": 0,
+        "actions": 2,
+        "transitions": 1,
+        "elapsedMs": 153.95
+      }
+    },
+    {
+      "name": "Graph traversal lab completion",
+      "baseline": {
+        "completed": 3,
+        "attempts": 3,
+        "clicks": 3,
+        "commands": 0,
+        "textEntries": 1,
+        "actions": 4,
+        "transitions": 1,
+        "elapsedMs": 199.29
+      },
+      "adapted": {
+        "completed": 3,
+        "attempts": 3,
+        "clicks": 2,
+        "commands": 1,
+        "textEntries": 2,
+        "actions": 5,
+        "transitions": 1,
+        "elapsedMs": 208.5
+      },
+      "suggestion": {
+        "completed": 3,
+        "attempts": 3,
+        "clicks": 3,
+        "commands": 0,
+        "textEntries": 1,
+        "actions": 4,
+        "transitions": 1,
+        "elapsedMs": 228.73
+      }
+    },
+    {
+      "name": "Upcoming deadline review",
+      "baseline": {
+        "completed": 3,
+        "attempts": 3,
+        "clicks": 1,
+        "commands": 0,
+        "textEntries": 0,
+        "actions": 1,
+        "transitions": 1,
+        "elapsedMs": 82.52
+      },
+      "adapted": {
+        "completed": 3,
+        "attempts": 3,
+        "clicks": 0,
+        "commands": 1,
+        "textEntries": 1,
+        "actions": 2,
+        "transitions": 1,
+        "elapsedMs": 80.66
+      },
+      "suggestion": {
+        "completed": 3,
+        "attempts": 3,
+        "clicks": 1,
+        "commands": 0,
+        "textEntries": 0,
+        "actions": 1,
+        "transitions": 1,
+        "elapsedMs": 91.36
+      }
+    },
+    {
+      "name": "Statistics revision and design memo completion",
+      "baseline": {
+        "completed": 3,
+        "attempts": 3,
+        "clicks": 6,
+        "commands": 0,
+        "textEntries": 1,
+        "actions": 7,
+        "transitions": 3,
+        "elapsedMs": 391
+      },
+      "adapted": {
+        "completed": 3,
+        "attempts": 3,
+        "clicks": 3,
+        "commands": 1,
+        "textEntries": 2,
+        "actions": 6,
+        "transitions": 1,
+        "elapsedMs": 264.93
+      },
+      "suggestion": null
+    },
+    {
+      "name": "Resume unfinished assignment",
+      "baseline": {
+        "completed": 3,
+        "attempts": 3,
+        "clicks": 1,
+        "commands": 0,
+        "textEntries": 1,
+        "actions": 2,
+        "transitions": 1,
+        "elapsedMs": 107.74
+      },
+      "adapted": {
+        "completed": 3,
+        "attempts": 3,
+        "clicks": 0,
+        "commands": 1,
+        "textEntries": 2,
+        "actions": 3,
+        "transitions": 1,
+        "elapsedMs": 94.99
+      },
+      "suggestion": {
+        "completed": 3,
+        "attempts": 3,
+        "clicks": 1,
+        "commands": 0,
+        "textEntries": 1,
+        "actions": 2,
+        "transitions": 1,
+        "elapsedMs": 116.64
+      }
+    }
+  ]
+}

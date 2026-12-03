@@ -1,0 +1,1171 @@
+{
+  "evaluation": "Fresh internal first pass",
+  "liveModelEvaluation": "not run",
+  "fixtureClock": "2026-12-03 09:00 local",
+  "corpusSha256": "b5c8f6bb3b6889c88de56008419a1ad61c41dd19ae07f5589a97b46af390a708",
+  "interpreterSha256": "b189744db6bad60b66d9fcad7989ec4c669119ea5e371652834051dc4e101ca2",
+  "summary": {
+    "total": 49,
+    "correctInterpretation": 27,
+    "correctClarification": 14,
+    "incorrect": 8,
+    "falsePositive": 0
+  },
+  "byCategory": {
+    "exam": {
+      "total": 5,
+      "correctInterpretation": 3,
+      "correctClarification": 0,
+      "incorrect": 2,
+      "falsePositive": 0
+    },
+    "assignment": {
+      "total": 5,
+      "correctInterpretation": 5,
+      "correctClarification": 0,
+      "incorrect": 0,
+      "falsePositive": 0
+    },
+    "deadlines": {
+      "total": 6,
+      "correctInterpretation": 4,
+      "correctClarification": 0,
+      "incorrect": 2,
+      "falsePositive": 0
+    },
+    "planning": {
+      "total": 3,
+      "correctInterpretation": 2,
+      "correctClarification": 0,
+      "incorrect": 1,
+      "falsePositive": 0
+    },
+    "course": {
+      "total": 3,
+      "correctInterpretation": 2,
+      "correctClarification": 0,
+      "incorrect": 1,
+      "falsePositive": 0
+    },
+    "notes": {
+      "total": 3,
+      "correctInterpretation": 3,
+      "correctClarification": 0,
+      "incorrect": 0,
+      "falsePositive": 0
+    },
+    "practice": {
+      "total": 2,
+      "correctInterpretation": 2,
+      "correctClarification": 0,
+      "incorrect": 0,
+      "falsePositive": 0
+    },
+    "overview": {
+      "total": 2,
+      "correctInterpretation": 1,
+      "correctClarification": 0,
+      "incorrect": 1,
+      "falsePositive": 0
+    },
+    "mixed": {
+      "total": 4,
+      "correctInterpretation": 3,
+      "correctClarification": 0,
+      "incorrect": 1,
+      "falsePositive": 0
+    },
+    "negation": {
+      "total": 2,
+      "correctInterpretation": 2,
+      "correctClarification": 0,
+      "incorrect": 0,
+      "falsePositive": 0
+    },
+    "clarification": {
+      "total": 14,
+      "correctInterpretation": 0,
+      "correctClarification": 14,
+      "incorrect": 0,
+      "falsePositive": 0
+    }
+  },
+  "rows": [
+    {
+      "expected": {
+        "id": 1,
+        "category": "exam",
+        "text": "Could you get the STA-201 final materials ready for me?",
+        "goals": [
+          "exam:applied-statistics"
+        ]
+      },
+      "result": "incorrect",
+      "actual": {
+        "decision": "preserve",
+        "goals": [
+          "exam:applied-statistics"
+        ],
+        "times": [],
+        "urgency": 0,
+        "preferences": {},
+        "clarification": "low-confidence",
+        "modelEligible": [
+          "exam"
+        ]
+      }
+    },
+    {
+      "expected": {
+        "id": 2,
+        "category": "exam",
+        "text": "Help me get ready for the quiz in Applied Statistcs",
+        "goals": [
+          "exam:applied-statistics"
+        ]
+      },
+      "result": "correctInterpretation",
+      "actual": {
+        "decision": "apply",
+        "goals": [
+          "exam:applied-statistics"
+        ],
+        "times": [],
+        "urgency": 0,
+        "preferences": {},
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 3,
+        "category": "exam",
+        "text": "Study for my Data Strucutres final the day after tomorrow",
+        "goals": [
+          "exam:data-structures"
+        ],
+        "time": "day-after-tomorrow",
+        "urgency": 0.55
+      },
+      "result": "correctInterpretation",
+      "actual": {
+        "decision": "apply",
+        "goals": [
+          "exam:data-structures"
+        ],
+        "times": [
+          "day-after-tomorrow"
+        ],
+        "urgency": 0.55,
+        "preferences": {},
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 4,
+        "category": "exam",
+        "text": "My DES 210 final is getting close",
+        "goals": [
+          "exam:interaction-design"
+        ]
+      },
+      "result": "correctInterpretation",
+      "actual": {
+        "decision": "apply",
+        "goals": [
+          "exam:interaction-design"
+        ],
+        "times": [],
+        "urgency": 0,
+        "preferences": {},
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 5,
+        "category": "exam",
+        "text": "I need to cram for the Interaction Design midterm",
+        "goals": [
+          "exam:interaction-design"
+        ]
+      },
+      "result": "incorrect",
+      "actual": {
+        "decision": "preserve",
+        "goals": [
+          "exam:interaction-design"
+        ],
+        "times": [],
+        "urgency": 0,
+        "preferences": {},
+        "clarification": "low-confidence",
+        "modelEligible": [
+          "exam"
+        ]
+      }
+    },
+    {
+      "expected": {
+        "id": 6,
+        "category": "assignment",
+        "text": "Pick up where I stopped on the design memo",
+        "goals": [
+          "assignment:interaction-design:heuristic-review"
+        ]
+      },
+      "result": "correctInterpretation",
+      "actual": {
+        "decision": "apply",
+        "goals": [
+          "assignment:interaction-design:heuristic-review"
+        ],
+        "times": [],
+        "urgency": 0,
+        "preferences": {},
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 7,
+        "category": "assignment",
+        "text": "Can we get back to my STA201 worksheet right away?",
+        "goals": [
+          "assignment:applied-statistics:sampling-summary"
+        ],
+        "urgency": 1
+      },
+      "result": "correctInterpretation",
+      "actual": {
+        "decision": "apply",
+        "goals": [
+          "assignment:applied-statistics:sampling-summary"
+        ],
+        "times": [],
+        "urgency": 1,
+        "preferences": {},
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 8,
+        "category": "assignment",
+        "text": "Finish and hand in my CS-204 lab by Tuesday",
+        "goals": [
+          "assignment:data-structures:graph-traversal"
+        ],
+        "time": "weekday"
+      },
+      "result": "correctInterpretation",
+      "actual": {
+        "decision": "apply",
+        "goals": [
+          "assignment:data-structures:graph-traversal"
+        ],
+        "times": [
+          "weekday"
+        ],
+        "urgency": 0.4,
+        "preferences": {},
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 9,
+        "category": "assignment",
+        "text": "Keep working on the graph traverssal lab",
+        "goals": [
+          "assignment:data-structures:graph-traversal"
+        ]
+      },
+      "result": "correctInterpretation",
+      "actual": {
+        "decision": "apply",
+        "goals": [
+          "assignment:data-structures:graph-traversal"
+        ],
+        "times": [],
+        "urgency": 0,
+        "preferences": {},
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 10,
+        "category": "assignment",
+        "text": "Carry on with the Interaction Design memo",
+        "goals": [
+          "assignment:interaction-design:heuristic-review"
+        ]
+      },
+      "result": "correctInterpretation",
+      "actual": {
+        "decision": "apply",
+        "goals": [
+          "assignment:interaction-design:heuristic-review"
+        ],
+        "times": [],
+        "urgency": 0,
+        "preferences": {},
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 11,
+        "category": "deadlines",
+        "text": "Of all my homework, what needs turning in first?",
+        "goals": [
+          "deadlines"
+        ]
+      },
+      "result": "incorrect",
+      "actual": {
+        "decision": "preserve",
+        "goals": [
+          "assignment"
+        ],
+        "times": [],
+        "urgency": 0,
+        "preferences": {},
+        "clarification": "partial",
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 12,
+        "category": "deadlines",
+        "text": "Where can I see which assignments are due by Monday?",
+        "goals": [
+          "deadlines"
+        ],
+        "time": "weekday"
+      },
+      "result": "correctInterpretation",
+      "actual": {
+        "decision": "apply",
+        "goals": [
+          "deadlines"
+        ],
+        "times": [
+          "weekday"
+        ],
+        "urgency": 0.4,
+        "preferences": {},
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 13,
+        "category": "deadlines",
+        "text": "When does my design memo have to be in?",
+        "goals": [
+          "deadlines:interaction-design"
+        ]
+      },
+      "result": "incorrect",
+      "actual": {
+        "decision": "apply",
+        "goals": [
+          "assignment:interaction-design:heuristic-review"
+        ],
+        "times": [],
+        "urgency": 0,
+        "preferences": {},
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 14,
+        "category": "deadlines",
+        "text": "What is already past due for STA201?",
+        "goals": [
+          "deadlines:applied-statistics"
+        ],
+        "urgency": 1
+      },
+      "result": "correctInterpretation",
+      "actual": {
+        "decision": "apply",
+        "goals": [
+          "deadlines:applied-statistics"
+        ],
+        "times": [],
+        "urgency": 1,
+        "preferences": {},
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 15,
+        "category": "deadlines",
+        "text": "List deadlines until Thursday",
+        "goals": [
+          "deadlines"
+        ],
+        "time": "weekday"
+      },
+      "result": "correctInterpretation",
+      "actual": {
+        "decision": "apply",
+        "goals": [
+          "deadlines"
+        ],
+        "times": [
+          "weekday"
+        ],
+        "urgency": 0.8,
+        "preferences": {},
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 16,
+        "category": "deadlines",
+        "text": "What comes due in the next few days for DSA?",
+        "goals": [
+          "deadlines:data-structures"
+        ],
+        "time": "next-few-days"
+      },
+      "result": "correctInterpretation",
+      "actual": {
+        "decision": "apply",
+        "goals": [
+          "deadlines:data-structures"
+        ],
+        "times": [
+          "next-few-days"
+        ],
+        "urgency": 0.55,
+        "preferences": {},
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 17,
+        "category": "planning",
+        "text": "Could I pull up the calnedar for next week?",
+        "goals": [
+          "planning"
+        ],
+        "time": "next-week"
+      },
+      "result": "correctInterpretation",
+      "actual": {
+        "decision": "apply",
+        "goals": [
+          "planning"
+        ],
+        "times": [
+          "next-week"
+        ],
+        "urgency": 0.2,
+        "preferences": {},
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 18,
+        "category": "planning",
+        "text": "I'd like to map out the school week",
+        "goals": [
+          "planning"
+        ]
+      },
+      "result": "incorrect",
+      "actual": {
+        "decision": "preserve",
+        "goals": [
+          "planning"
+        ],
+        "times": [],
+        "urgency": 0,
+        "preferences": {},
+        "clarification": "low-confidence",
+        "modelEligible": [
+          "planning"
+        ]
+      }
+    },
+    {
+      "expected": {
+        "id": 19,
+        "category": "planning",
+        "text": "How's my timetable looking for Friday?",
+        "goals": [
+          "planning"
+        ],
+        "time": "weekday"
+      },
+      "result": "correctInterpretation",
+      "actual": {
+        "decision": "apply",
+        "goals": [
+          "planning"
+        ],
+        "times": [
+          "weekday"
+        ],
+        "urgency": 0.65,
+        "preferences": {},
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 20,
+        "category": "course",
+        "text": "Find the syllbus for interaction design",
+        "goals": [
+          "course:interaction-design"
+        ]
+      },
+      "result": "correctInterpretation",
+      "actual": {
+        "decision": "apply",
+        "goals": [
+          "course:interaction-design"
+        ],
+        "times": [],
+        "urgency": 0,
+        "preferences": {},
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 21,
+        "category": "course",
+        "text": "Who teaches CS-204?",
+        "goals": [
+          "course:data-structures"
+        ]
+      },
+      "result": "incorrect",
+      "actual": {
+        "decision": "preserve",
+        "goals": [
+          "course:data-structures"
+        ],
+        "times": [],
+        "urgency": 0,
+        "preferences": {},
+        "clarification": "low-confidence",
+        "modelEligible": [
+          "course"
+        ]
+      }
+    },
+    {
+      "expected": {
+        "id": 22,
+        "category": "course",
+        "text": "Bring up the STA201 course guide",
+        "goals": [
+          "course:applied-statistics"
+        ]
+      },
+      "result": "correctInterpretation",
+      "actual": {
+        "decision": "apply",
+        "goals": [
+          "course:applied-statistics"
+        ],
+        "times": [],
+        "urgency": 0,
+        "preferences": {},
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 23,
+        "category": "notes",
+        "text": "Read my course notes for DES-210",
+        "goals": [
+          "notes:interaction-design"
+        ]
+      },
+      "result": "correctInterpretation",
+      "actual": {
+        "decision": "apply",
+        "goals": [
+          "notes:interaction-design"
+        ],
+        "times": [],
+        "urgency": 0,
+        "preferences": {},
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 24,
+        "category": "notes",
+        "text": "I want to look back at the DSA lecture summary",
+        "goals": [
+          "notes:data-structures"
+        ]
+      },
+      "result": "correctInterpretation",
+      "actual": {
+        "decision": "apply",
+        "goals": [
+          "notes:data-structures"
+        ],
+        "times": [],
+        "urgency": 0,
+        "preferences": {},
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 25,
+        "category": "notes",
+        "text": "Could I see the ntoes from yesterday's studio critique?",
+        "goals": [
+          "notes:interaction-design"
+        ]
+      },
+      "result": "correctInterpretation",
+      "actual": {
+        "decision": "apply",
+        "goals": [
+          "notes:interaction-design"
+        ],
+        "times": [],
+        "urgency": 0,
+        "preferences": {},
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 26,
+        "category": "practice",
+        "text": "Give me a quiz on depth-first search",
+        "goals": [
+          "practice:data-structures"
+        ]
+      },
+      "result": "correctInterpretation",
+      "actual": {
+        "decision": "apply",
+        "goals": [
+          "practice:data-structures"
+        ],
+        "times": [],
+        "urgency": 0,
+        "preferences": {},
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 27,
+        "category": "practice",
+        "text": "I'd like to run through some graph search practice problems",
+        "goals": [
+          "practice:data-structures"
+        ]
+      },
+      "result": "correctInterpretation",
+      "actual": {
+        "decision": "apply",
+        "goals": [
+          "practice:data-structures"
+        ],
+        "times": [],
+        "urgency": 0,
+        "preferences": {},
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 28,
+        "category": "overview",
+        "text": "An at-a-glance overview of my assignments, please",
+        "goals": [
+          "overview"
+        ]
+      },
+      "result": "incorrect",
+      "actual": {
+        "decision": "preserve",
+        "goals": [
+          "overview"
+        ],
+        "times": [],
+        "urgency": 0,
+        "preferences": {},
+        "clarification": "low-confidence",
+        "modelEligible": [
+          "overview"
+        ]
+      }
+    },
+    {
+      "expected": {
+        "id": 29,
+        "category": "overview",
+        "text": "Turn off focus mode; increase the contrast",
+        "goals": [
+          "overview"
+        ],
+        "preferences": {
+          "focusMode": false,
+          "contrast": "high"
+        }
+      },
+      "result": "correctInterpretation",
+      "actual": {
+        "decision": "apply",
+        "goals": [
+          "overview"
+        ],
+        "times": [],
+        "urgency": 0,
+        "preferences": {
+          "focusMode": false,
+          "contrast": "high"
+        },
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 30,
+        "category": "mixed",
+        "text": "Complete the DES210 memo, then study for the CS204 midterm tonight",
+        "goals": [
+          "assignment:interaction-design:heuristic-review",
+          "exam:data-structures"
+        ],
+        "time": "tonight",
+        "urgency": 0.8
+      },
+      "result": "incorrect",
+      "actual": {
+        "decision": "apply",
+        "goals": [
+          "course:interaction-design",
+          "exam:data-structures"
+        ],
+        "times": [
+          "tonight"
+        ],
+        "urgency": 0.8,
+        "preferences": {},
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 31,
+        "category": "mixed",
+        "text": "Show my overdue deadlines; open the syllabus for DSA",
+        "goals": [
+          "deadlines",
+          "course:data-structures"
+        ],
+        "urgency": 1
+      },
+      "result": "correctInterpretation",
+      "actual": {
+        "decision": "apply",
+        "goals": [
+          "deadlines",
+          "course:data-structures"
+        ],
+        "times": [],
+        "urgency": 1,
+        "preferences": {},
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 32,
+        "category": "mixed",
+        "text": "Open my timetable for Monday plus finish the applied statistics worksheet",
+        "goals": [
+          "planning",
+          "assignment:applied-statistics:sampling-summary"
+        ],
+        "time": "weekday"
+      },
+      "result": "correctInterpretation",
+      "actual": {
+        "decision": "apply",
+        "goals": [
+          "planning",
+          "assignment:applied-statistics:sampling-summary"
+        ],
+        "times": [
+          "weekday"
+        ],
+        "urgency": 0.4,
+        "preferences": {},
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 33,
+        "category": "mixed",
+        "text": "Prepare for the Statistics final while I finish the BFS lab",
+        "goals": [
+          "exam:applied-statistics",
+          "assignment:data-structures:graph-traversal"
+        ]
+      },
+      "result": "correctInterpretation",
+      "actual": {
+        "decision": "apply",
+        "goals": [
+          "exam:applied-statistics",
+          "assignment:data-structures:graph-traversal"
+        ],
+        "times": [],
+        "urgency": 0,
+        "preferences": {},
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 34,
+        "category": "negation",
+        "text": "Don't show my STA201 notes; read my CS204 notes instead",
+        "goals": [
+          "notes:data-structures"
+        ]
+      },
+      "result": "correctInterpretation",
+      "actual": {
+        "decision": "apply",
+        "goals": [
+          "notes:data-structures"
+        ],
+        "times": [],
+        "urgency": 0,
+        "preferences": {},
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 35,
+        "category": "negation",
+        "text": "Avoid the quiz; pull up the DES210 course materials",
+        "goals": [
+          "course:interaction-design"
+        ]
+      },
+      "result": "correctInterpretation",
+      "actual": {
+        "decision": "apply",
+        "goals": [
+          "course:interaction-design"
+        ],
+        "times": [],
+        "urgency": 0,
+        "preferences": {},
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 36,
+        "category": "clarification",
+        "text": "Focus mode on but switch to the full layout",
+        "clarify": true
+      },
+      "result": "correctClarification",
+      "actual": {
+        "decision": "preserve",
+        "goals": [
+          "overview"
+        ],
+        "times": [],
+        "urgency": 0,
+        "preferences": {},
+        "clarification": "contradictory",
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 37,
+        "category": "clarification",
+        "text": "Make the type bigger and use the default font size",
+        "clarify": true
+      },
+      "result": "correctClarification",
+      "actual": {
+        "decision": "preserve",
+        "goals": [
+          "overview"
+        ],
+        "times": [],
+        "urgency": 0,
+        "preferences": {
+          "textScale": 1
+        },
+        "clarification": "partial",
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 38,
+        "category": "clarification",
+        "text": "Don't show the CS204 notes; open my DSA notes",
+        "clarify": true
+      },
+      "result": "correctClarification",
+      "actual": {
+        "decision": "preserve",
+        "goals": [
+          "notes:data-structures"
+        ],
+        "times": [],
+        "urgency": 0,
+        "preferences": {},
+        "clarification": "contradictory",
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 39,
+        "category": "clarification",
+        "text": "Give me two different options, the statistics final or the UX design final",
+        "clarify": true
+      },
+      "result": "correctClarification",
+      "actual": {
+        "decision": "preserve",
+        "goals": [
+          "exam"
+        ],
+        "times": [],
+        "urgency": 0,
+        "preferences": {},
+        "clarification": "ambiguous-target",
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 40,
+        "category": "clarification",
+        "text": "Show my due dates on Friday or Sunday",
+        "clarify": true
+      },
+      "result": "correctClarification",
+      "actual": {
+        "decision": "preserve",
+        "goals": [
+          "deadlines"
+        ],
+        "times": [
+          "weekday",
+          "weekday"
+        ],
+        "urgency": 0.65,
+        "preferences": {},
+        "clarification": "ambiguous-time",
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 41,
+        "category": "clarification",
+        "text": "Show my deadlines on 2026-11-31",
+        "clarify": true
+      },
+      "result": "correctClarification",
+      "actual": {
+        "decision": "preserve",
+        "goals": [
+          "deadlines"
+        ],
+        "times": [],
+        "urgency": 0,
+        "preferences": {},
+        "clarification": "ambiguous-time",
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 42,
+        "category": "clarification",
+        "text": "Move the deadline for the heuristic memo to Tuesday",
+        "clarify": true
+      },
+      "result": "correctClarification",
+      "actual": {
+        "decision": "preserve",
+        "goals": [],
+        "times": [],
+        "urgency": 0,
+        "preferences": {},
+        "clarification": "unsupported",
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 43,
+        "category": "clarification",
+        "text": "Upload my BFS lab to the campus portal",
+        "clarify": true
+      },
+      "result": "correctClarification",
+      "actual": {
+        "decision": "preserve",
+        "goals": [],
+        "times": [],
+        "urgency": 0,
+        "preferences": {},
+        "clarification": "unsupported",
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 44,
+        "category": "clarification",
+        "text": "Show my calendar and register me for a new course",
+        "clarify": true
+      },
+      "result": "correctClarification",
+      "actual": {
+        "decision": "preserve",
+        "goals": [
+          "planning"
+        ],
+        "times": [],
+        "urgency": 0,
+        "preferences": {},
+        "clarification": "partial",
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 45,
+        "category": "clarification",
+        "text": "Book me a taxi right now",
+        "clarify": true
+      },
+      "result": "correctClarification",
+      "actual": {
+        "decision": "preserve",
+        "goals": [],
+        "times": [],
+        "urgency": 0,
+        "preferences": {},
+        "clarification": "unsupported",
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 46,
+        "category": "clarification",
+        "text": "I'd like a practice quiz for DES210",
+        "clarify": true
+      },
+      "result": "correctClarification",
+      "actual": {
+        "decision": "preserve",
+        "goals": [
+          "practice:interaction-design"
+        ],
+        "times": [],
+        "urgency": 0,
+        "preferences": {},
+        "clarification": "unavailable-practice",
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 47,
+        "category": "clarification",
+        "text": "Check the deadline for the calculus homework or the chemistry lab",
+        "clarify": true
+      },
+      "result": "correctClarification",
+      "actual": {
+        "decision": "preserve",
+        "goals": [
+          "assignment",
+          "deadlines"
+        ],
+        "times": [],
+        "urgency": 0,
+        "preferences": {},
+        "clarification": "ambiguous-target",
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 48,
+        "category": "clarification",
+        "text": "Something is coming up, but I don't know what",
+        "clarify": true
+      },
+      "result": "correctClarification",
+      "actual": {
+        "decision": "preserve",
+        "goals": [],
+        "times": [],
+        "urgency": 0,
+        "preferences": {},
+        "clarification": "unsupported",
+        "modelEligible": []
+      }
+    },
+    {
+      "expected": {
+        "id": 49,
+        "category": "clarification",
+        "text": "Please forward the worksheet to the instructor and then show my schedule",
+        "clarify": true
+      },
+      "result": "correctClarification",
+      "actual": {
+        "decision": "preserve",
+        "goals": [
+          "planning"
+        ],
+        "times": [],
+        "urgency": 0,
+        "preferences": {},
+        "clarification": "partial",
+        "modelEligible": []
+      }
+    }
+  ]
+}
