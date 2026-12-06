@@ -8,3 +8,15 @@ coverage/
 !.env.example
 
 harness/
+
+# Keep the public README and localize other Markdown files.
+*.[mM][dD]
+!/README.md
+
+# Keep the JSON files required for installation, builds, and linting.
+*.json
+*.jsonl
+!/package.json
+!/package-lock.json
+!/tsconfig.json
+!/biome.json
